@@ -1,0 +1,10 @@
+Quem escreveu "Os Maias"?|Camilo Castelo Branco|Eça de Queirós|Fernando Pessoa|Saramago|B
+Quem escreveu "A Ilíada"?|Homero|Dante|Shakespeare|Camões|A
+Quem escreveu "1984"?|Orwell|Huxley|Tolkien|Rowling|A
+Quem escreveu "Odisseia"?|Homero|Camões|Virgílio|Dante|A
+Qual é o género de "1984"?|Romance histórico|Ficção científica|Distopia|Drama|C
+Quem escreveu "Memorial do Convento"?|Saramago|Pessoa|Eça|Camões|A
+Quem escreveu "O Senhor dos Anéis"?|Tolkien|Rowling|Lewis|King|A
+Quem escreveu "Os Miseráveis"?|Victor Hugo|Dante|Shakespeare|Cervantes|A
+Quem escreveu "A Divina Comédia"?|Dante|Homero|Camões|Shakespeare|A
+Quem escreveu "A Metamorfose"?|Kafka|Orwell|Hugo|Camões|A

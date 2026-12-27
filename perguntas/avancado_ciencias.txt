@@ -1,0 +1,10 @@
+Qual é a unidade de medida da força?|Joule|Watt|Newton|Pascal|C
+Qual partícula tem carga negativa?|Protão|Neutrão|Eletrão|Núcleo|C
+Qual é o número atómico do carbono?|6|8|12|14|A
+Quem propôs a teoria da relatividade?|Newton|Einstein|Galileu|Tesla|B
+Qual é a fórmula do dióxido de carbono?|CO2|O2|C2O|CO|A
+Qual é o elemento mais abundante no universo?|Oxigénio|Carbono|Hidrogénio|Hélio|C
+Qual é a unidade de corrente elétrica?|Volt|Ohm|Ampere|Watt|C
+Qual é o planeta com anéis mais visíveis?|Júpiter|Saturno|Urano|Neptuno|B
+Qual é o processo de evaporação da água nas plantas?|Transpiração|Respiração|Mitose|Fotossíntese|A
+Qual é a constante aproximada da gravidade na Terra?|9,8 m/s²|8,9 m/s²|10,5 m/s²|7,8 m/s²|A

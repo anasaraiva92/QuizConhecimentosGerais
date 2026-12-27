@@ -1,0 +1,10 @@
+Qual é o planeta mais próximo do Sol?|Vénus|Marte|Mercúrio|Júpiter|C
+Qual é o gás essencial para a respiração humana?|Oxigénio|Hidrogénio|Azoto|Hélio|A
+Qual é a fórmula química da água?|H2O|CO2|O2|NaCl|A
+Qual é o maior órgão do corpo humano?|Coração|Pele|Pulmão|Fígado|B
+Quantos estados físicos principais existem?|2|3|4|5|B
+Qual é o centro do sistema solar?|Lua|Terra|Sol|Marte|C
+Que vitamina obtemos principalmente do Sol?|A|B12|C|D|D
+Qual é o símbolo químico do ouro?|Au|Ag|O|Go|A
+Qual é o nome do processo das plantas que produz oxigénio?|Respiração|Fotossíntese|Digestão|Evaporação|B
+Qual é o planeta conhecido como planeta vermelho?|Vénus|Marte|Saturno|Urano|B

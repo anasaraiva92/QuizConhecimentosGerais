@@ -1,0 +1,10 @@
+O que significa CPU?|Central Processing Unit|Computer Personal Unit|Control Processing Unit|Central Print Unit|A
+Qual é o sistema operativo da Microsoft?|Linux|Windows|MacOS|Android|B
+Qual destes é um navegador de internet?|Excel|Chrome|Word|PowerPoint|B
+Qual destes é um dispositivo de entrada?|Monitor|Teclado|Impressora|Coluna|B
+Qual destes é um dispositivo de saída?|Rato|Teclado|Monitor|Scanner|C
+Qual linguagem é usada para estruturar páginas web?|HTML|C++|Python|Java|A
+Qual é a extensão típica de um ficheiro Word?|.exe|.docx|.jpg|.mp3|B
+Qual destes é um sistema operativo móvel?|Windows 10|Linux|Android|Ubuntu|C
+Qual destes é um antivírus?|Avast|Chrome|Word|Excel|A
+O que significa USB?|Universal Serial Bus|United System Base|User Serial Board|Universal System Box|A

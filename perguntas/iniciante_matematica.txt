@@ -1,0 +1,10 @@
+Quanto é 5 + 7?|10|11|12|13|C
+Quanto é 9 x 3?|18|21|24|27|D
+Qual é a raiz quadrada de 16?|2|4|6|8|B
+Quanto é 15 - 8?|6|7|8|9|B
+Quanto é 100 dividido por 10?|5|10|20|50|B
+Qual é metade de 50?|20|25|30|35|B
+Quanto é 6 x 6?|30|32|34|36|D
+Quanto é 81 dividido por 9?|7|8|9|10|C
+Qual é o valor de 3²?|6|9|12|3|B
+Quanto é 20% de 100?|10|15|20|25|C

@@ -1,0 +1,10 @@
+Qual é o desporto mais praticado no mundo?|Futebol|Basquetebol|Ténis|Natação|A
+Quantos jogadores tem uma equipa de futebol em campo?|9|10|11|12|C
+Em que desporto se utiliza uma bola oval?|Râguebi|Futebol|Andebol|Voleibol|A
+Quantos sets são necessários para ganhar um jogo de ténis masculino (Grand Slam)?|2|3|4|5|B
+Qual é o país conhecido como berço dos Jogos Olímpicos?|Itália|Grécia|França|Espanha|B
+Em que desporto se usa uma tabela e um cesto?|Basquetebol|Andebol|Futebol|Voleibol|A
+Quantos jogadores tem uma equipa de voleibol em campo?|5|6|7|8|B
+Que país venceu o Campeonato do Mundo de Futebol em 2018?|Alemanha|Brasil|França|Argentina|C
+Qual é o nome do torneio mais importante de clubes da Europa no futebol?|Liga Europa|Taça UEFA|Champions League|Supertaça|C
+Em que desporto se utiliza uma raquete e uma peteca?|Ténis|Badminton|Squash|Padel|B

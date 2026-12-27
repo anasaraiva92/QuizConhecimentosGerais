@@ -1,0 +1,10 @@
+Qual é o maior planeta do sistema solar?|Saturno|Júpiter|Neptuno|Terra|B
+Qual é o símbolo químico do ferro?|Fe|Fr|Ir|F|A
+Quantos cromossomas tem o ser humano?|44|45|46|48|C
+Qual é o gás responsável pelo efeito de estufa?|Oxigénio|Dióxido de carbono|Hidrogénio|Hélio|B
+Qual é a unidade básica da vida?|Molécula|Célula|Átomo|Tecido|B
+Qual é a velocidade aproximada da luz?|300.000 km/s|150.000 km/s|30.000 km/s|3.000 km/s|A
+Qual é o nome do processo de divisão celular?|Fotossíntese|Mitose|Digestão|Evaporação|B
+Qual é o pH neutro?|5|6|7|8|C
+Qual é o órgão responsável por bombear sangue?|Pulmão|Cérebro|Coração|Rim|C
+Qual é o metal líquido à temperatura ambiente?|Ferro|Mercúrio|Cobre|Ouro|B

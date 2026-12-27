@@ -1,0 +1,10 @@
+Quem escreveu "Guerra e Paz"?|Tolstoi|Dostoiévski|Kafka|Hugo|A
+Quem escreveu "Crime e Castigo"?|Tolstoi|Dostoiévski|Hugo|Orwell|B
+Quem escreveu "O Nome da Rosa"?|Umberto Eco|Orwell|Camões|Kafka|A
+Quem escreveu "Ulisses"?|Joyce|Orwell|Dante|Hugo|A
+Quem escreveu "Dom Quixote"?|Cervantes|Shakespeare|Hugo|Dante|A
+Quem escreveu "A República"?|Platão|Aristóteles|Sócrates|Homero|A
+Quem escreveu "Fausto"?|Goethe|Kafka|Orwell|Tolstoi|A
+Quem escreveu "Madame Bovary"?|Flaubert|Hugo|Kafka|Orwell|A
+Quem escreveu "O Processo"?|Kafka|Hugo|Tolstoi|Eco|A
+Quem escreveu "Hamlet"?|Shakespeare|Hugo|Dante|Eco|A

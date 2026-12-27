@@ -1,0 +1,10 @@
+Quanto é 12 x 8?|84|92|96|88|C
+Qual é o valor de π (aproximadamente)?|2,14|3,14|4,13|3,41|B
+Quanto é 144 dividido por 12?|10|11|12|13|C
+Qual é a raiz quadrada de 81?|7|8|9|10|C
+Quanto é 25% de 200?|25|40|50|60|C
+Qual é o resultado de 5³?|15|25|125|75|C
+Quanto é 18 + 27?|44|45|46|47|B
+Quanto é 7 x 9?|56|63|72|49|B
+Qual é a área de um quadrado de lado 5?|10|20|25|30|C
+Quanto é 1000 dividido por 25?|30|35|40|45|C

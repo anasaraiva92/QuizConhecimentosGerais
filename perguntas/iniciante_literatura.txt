@@ -1,0 +1,10 @@
+Quem escreveu "Os Lusíadas"?|Fernando Pessoa|Luís de Camões|Eça de Queirós|José Saramago|B
+Quem escreveu "Harry Potter"?|J.K. Rowling|Stephen King|Dan Brown|J.R.R. Tolkien|A
+Qual é o autor de "Os Maias"?|Camilo Castelo Branco|Eça de Queirós|Fernando Pessoa|José Saramago|B
+Quem escreveu "Dom Quixote"?|Shakespeare|Miguel de Cervantes|Camões|Victor Hugo|B
+Qual é o género de "Os Lusíadas"?|Romance|Poesia épica|Drama|Comédia|B
+Quem escreveu "A Mensagem"?|Eça de Queirós|Fernando Pessoa|Camões|Sophia de Mello Breyner|B
+Quem escreveu "Romeu e Julieta"?|Shakespeare|Camões|Dante|Homer|A
+Qual é o autor de "O Principezinho"?|Victor Hugo|Antoine de Saint-Exupéry|Machado de Assis|José Saramago|B
+Quem escreveu "Ensaio sobre a Cegueira"?|José Saramago|Fernando Pessoa|Eça de Queirós|Camões|A
+Qual é o tipo de texto de um conto?|Texto curto|Texto técnico|Texto científico|Texto matemático|A

@@ -1,0 +1,10 @@
+Quantos jogadores compõem uma equipa de andebol em campo?|5|6|7|8|C
+Qual país organizou o Mundial de Futebol 2014?|Alemanha|Brasil|França|Rússia|B
+Em que desporto compete Cristiano Ronaldo?|Ténis|Futebol|Râguebi|Basquetebol|B
+Qual é a duração de um jogo oficial de futebol?|80 minutos|100 minutos|90 minutos|120 minutos|C
+Qual é o desporto de Rafael Nadal?|Ténis|Golfe|Andebol|Futebol|A
+Quantos períodos tem um jogo de basquetebol FIBA?|2|3|4|5|C
+Em que desporto se usa uma pista de gelo?|Hóquei no gelo|Futebol|Râguebi|Andebol|A
+Qual país ganhou o Euro 2016?|Portugal|Espanha|Alemanha|França|A
+Qual é a distância de uma maratona?|40 km|41 km|42,195 km|45 km|C
+Qual é o país de origem do judo?|China|Japão|Coreia|Tailândia|B

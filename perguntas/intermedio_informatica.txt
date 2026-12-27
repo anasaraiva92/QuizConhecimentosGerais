@@ -1,0 +1,10 @@
+Qual linguagem é orientada a objetos?|HTML|CSS|C++|SQL|C
+Qual é o significado de RAM?|Random Access Memory|Read Access Memory|Rapid Access Module|Run Active Memory|A
+Qual destes é um sistema operativo open-source?|Windows|MacOS|Linux|iOS|C
+Qual protocolo é usado para navegação web?|FTP|HTTP|SMTP|TCP|B
+Qual é a extensão de ficheiros executáveis Windows?|.doc|.exe|.jpg|.txt|B
+Qual destes é uma linguagem de programação?|Python|Excel|Chrome|Word|A
+O que significa URL?|Uniform Resource Locator|Universal Run Link|Unique Resource Link|User Random Location|A
+Qual é a função do firewall?|Imprimir|Proteger rede|Criar ficheiros|Programar|B
+Qual destes é um motor de base de dados?|MySQL|Photoshop|Chrome|Word|A
+Qual é o sistema binário baseado em?|Base 2|Base 8|Base 10|Base 16|A

@@ -1,0 +1,10 @@
+Quanto é 15²?|200|210|225|250|C
+Qual é o valor de √144?|10|11|12|14|C
+Quanto é 7³?|343|321|300|350|A
+Quanto é 45 x 12?|520|540|560|580|B
+Qual é o logaritmo de 100 na base 10?|1|2|10|100|B
+Quanto é 2⁵?|16|24|32|64|C
+Qual é a fórmula da área do círculo?|πr²|2πr|πd|r²|A
+Quanto é 360 dividido por 9?|30|35|40|45|C
+Qual é a soma dos ângulos internos de um triângulo?|90°|180°|270°|360°|B
+Quanto é 8²?|54|60|64|72|C

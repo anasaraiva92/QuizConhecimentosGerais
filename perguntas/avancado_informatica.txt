@@ -1,0 +1,10 @@
+Qual linguagem é usada para bases de dados?|SQL|HTML|CSS|XML|A
+Qual é o protocolo seguro da web?|HTTP|HTTPS|FTP|SMTP|B
+Qual é a função principal do compilador?|Executar|Traduzir código|Guardar ficheiros|Apagar dados|B
+Qual é o número de bits de um byte?|4|6|8|16|C
+Qual destes é um paradigma de programação?|Imperativo|Documento|Imagem|Rede|A
+Qual é o nome do sistema de controlo de versões mais usado?|Git|Excel|Word|FTP|A
+Qual linguagem é usada para estilizar páginas web?|CSS|C++|Java|Python|A
+Qual é o significado de IP?|Internet Protocol|Internal Program|Input Process|Internet Page|A
+Qual destes é um sistema operativo da Apple?|Linux|Windows|MacOS|Ubuntu|C
+Qual é o conceito de IA?|Internet Avançada|Inteligência Artificial|Interface Aplicada|Informação Ativa|B

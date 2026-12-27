@@ -1,0 +1,10 @@
+Quantos jogadores compõem uma equipa de râguebi union?|13|14|15|16|C
+Qual país venceu o Mundial 2002?|Alemanha|Brasil|França|Argentina|B
+Qual é o tempo de cada parte no andebol?|25 min|30 min|35 min|40 min|B
+Quantos Grand Slams venceu Federer?|15|18|20|22|C
+Qual país tem mais títulos mundiais de futebol?|Alemanha|Itália|Brasil|Argentina|C
+Qual é a duração de uma prova olímpica de maratona?|42,195 km|40 km|45 km|41 km|A
+Qual é o desporto de Usain Bolt?|Ciclismo|Atletismo|Natação|Basquetebol|B
+Qual país ganhou o Mundial 2010?|Alemanha|Brasil|Espanha|França|C
+Qual é o nome da liga principal da NBA?|Eastern League|Western League|National Basketball Association|Pro League|C
+Em que país nasceu o basquetebol?|Canadá|EUA|França|Espanha|B
